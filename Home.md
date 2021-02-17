@@ -1,1 +1,1 @@
-Welcome to the fastapicrudjointure wiki!
+https://fastapi.tiangolo.com/tutorial/sql-databases/
